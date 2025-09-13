@@ -1,0 +1,44 @@
+h1 {
+    background-color:red;
+    font-size:3rem;
+    text-align: center;
+    padding: 50px;
+    text-transform: uppercase;
+}
+img {
+    height: 300px;
+}
+div {
+    background-color: bisque;
+    padding: 25px;
+    text-align: center;
+}
+p {
+    font-size: 3rem;
+}  
+a{
+    font-size: 3rem;
+    text-transform: capitalize;
+    text-align: center;
+    text-decoration: none;
+}
+nav{
+    background-color: green;
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+section{
+    background-color: yellowgreen;
+    text-align: center;
+    justify-content: center;
+}
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 3rem;
+}
+body{
+    background-image: url("/image/download.jpeg");
+}
